@@ -21,7 +21,7 @@
                 "open_issues": 477,
                 "owner": "justadudewhohacks",
                 "repo": "face-api.js",
-                "stars": 17993,
+                "stars": 17994,
                 "topics": [
                   "age-estimation",
                   "emotion-recognition",
@@ -181,7 +181,7 @@
                 "id": 28979124,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-19T02:34:38Z",
+                "last_commit": "2026-11-30T01:04:20Z",
                 "open_issues": 20,
                 "owner": "harvardartmuseums",
                 "repo": "api-docs",
@@ -273,7 +273,7 @@
                 "open_issues": 0,
                 "owner": "fedeperin",
                 "repo": "potterapi",
-                "stars": 127,
+                "stars": 128,
                 "topics": [
                   "api",
                   "espanol",
@@ -336,7 +336,7 @@
                 "open_issues": 2,
                 "owner": "thundercomb",
                 "repo": "poetrydb",
-                "stars": 664,
+                "stars": 665,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:22:23.931Z"
@@ -357,7 +357,7 @@
                 "open_issues": 33,
                 "owner": "fawazahmed0",
                 "repo": "quran-api",
-                "stars": 1223,
+                "stars": 1224,
                 "topics": [
                   "al-quran",
                   "api",
@@ -678,7 +678,7 @@
                 "open_issues": 7,
                 "owner": "jsdelivr",
                 "repo": "data.jsdelivr.com",
-                "stars": 250,
+                "stars": 251,
                 "topics": [
                   "api",
                   "esm",
@@ -810,7 +810,7 @@
                 "open_issues": 29,
                 "owner": "Cgboal",
                 "repo": "SonarSearch",
-                "stars": 648,
+                "stars": 649,
                 "topics": [
                   "bugbounty",
                   "dns",
@@ -947,6 +947,36 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "Fear Gauge by Trifecta Signals",
+              "description": "Daily close-based stock market sentiment gauge (0-100) as free JSON No Yes",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Read the Trifecta Fear Gauge — a free, daily market-sentiment feed (JSON) — with Python and JavaScript examples.",
+                "homepage": "https://trifectasignals.com/fear-gauge",
+                "id": 1473557958,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2026-11-27T02:40:24Z",
+                "open_issues": 0,
+                "owner": "trifectasignals",
+                "repo": "fear-gauge-feed",
+                "stars": 1,
+                "topics": [
+                  "fear-and-greed",
+                  "finance-data",
+                  "javascript",
+                  "json-feed",
+                  "market-sentiment",
+                  "python",
+                  "rss-feed",
+                  "stock-market"
+                ]
+              },
+              "first_seen": "2026-11-30T01:55:22.686Z"
+            },
             {
               "node_type": "item",
               "title": "Real Time Finance",
@@ -1088,7 +1118,7 @@
                 "open_issues": 9,
                 "owner": "andyklimczak",
                 "repo": "TheReportOfTheWeek-API",
-                "stars": 66,
+                "stars": 67,
                 "topics": [
                   "api",
                   "drink",
@@ -1228,7 +1258,7 @@
                 "id": 218856223,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T13:06:16Z",
+                "last_commit": "2026-11-29T22:08:06Z",
                 "open_issues": 20,
                 "owner": "favware",
                 "repo": "graphql-pokemon",
@@ -1399,8 +1429,8 @@
                 "id": 259080904,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T18:04:55Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T05:22:28Z",
+                "open_issues": 2,
                 "owner": "DiljotSG",
                 "repo": "MCU-Countdown",
                 "stars": 239,
@@ -1751,7 +1781,7 @@
                 "open_issues": 11,
                 "owner": "cyberboysumanjay",
                 "repo": "JioSaavnAPI",
-                "stars": 474,
+                "stars": 473,
                 "topics": [
                   "api",
                   "downloadermp3",
@@ -1977,8 +2007,8 @@
                 "id": 25596429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:28:36Z",
-                "open_issues": 46,
+                "last_commit": "2026-11-29T15:00:06Z",
+                "open_issues": 43,
                 "owner": "Hipo",
                 "repo": "university-domains-list",
                 "stars": 1685,
@@ -2009,7 +2039,7 @@
                 "open_issues": 296,
                 "owner": "anuraghazra",
                 "repo": "github-readme-stats",
-                "stars": 79841,
+                "stars": 79846,
                 "topics": [
                   "dynamic",
                   "profile-readme",
@@ -2130,8 +2160,8 @@
                 "id": 359687154,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-26T19:32:30Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-29T15:57:52Z",
+                "open_issues": 27,
                 "owner": "DenverCoder1",
                 "repo": "readme-typing-svg",
                 "stars": 9561,
@@ -2214,7 +2244,7 @@
                 "open_issues": 79,
                 "owner": "r-spacex",
                 "repo": "SpaceX-API",
-                "stars": 10919,
+                "stars": 10918,
                 "topics": [
                   "api",
                   "capsule",
@@ -2427,7 +2457,7 @@
                 "open_issues": 88,
                 "owner": "mozilla",
                 "repo": "http-observatory",
-                "stars": 1848,
+                "stars": 1847,
                 "topics": []
               },
               "first_seen": "2026-10-13T02:00:35.547Z"
@@ -2518,7 +2548,7 @@
                 "open_issues": 5,
                 "owner": "HackerNews",
                 "repo": "API",
-                "stars": 13462,
+                "stars": 13466,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:22:23.931Z"
@@ -2539,7 +2569,7 @@
                 "open_issues": 13,
                 "owner": "Phineas",
                 "repo": "lanyard",
-                "stars": 1505,
+                "stars": 1507,
                 "topics": [
                   "discord",
                   "discord-rpc",
@@ -2592,7 +2622,7 @@
                 "open_issues": 4,
                 "owner": "azharimm",
                 "repo": "football-standings-api",
-                "stars": 122,
+                "stars": 123,
                 "topics": [
                   "api",
                   "express",
@@ -2880,8 +2910,8 @@
                 "id": 259080904,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T18:04:55Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T05:22:28Z",
+                "open_issues": 2,
                 "owner": "DiljotSG",
                 "repo": "MCU-Countdown",
                 "stars": 239,
@@ -3046,7 +3076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:14:21.624Z",
+    "last_updated": "2026-11-30T01:55:22.686Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative list of public APIs for developers",
@@ -3054,11 +3084,11 @@
       "id": 490985210,
       "language": "JavaScript",
       "license": "MIT",
-      "last_commit": "2026-11-28T23:12:39Z",
-      "open_issues": 49,
+      "last_commit": "2026-11-29T23:23:31Z",
+      "open_issues": 52,
       "owner": "marcelscruz",
       "repo": "public-apis",
-      "stars": 9790,
+      "stars": 9794,
       "topics": [
         "apis",
         "awesome",
@@ -3071,7 +3101,7 @@
         "resources"
       ]
     },
-    "original_repository_sha": "347e7e5181cb7f8140d095060be98f15b654f55a",
+    "original_repository_sha": "0b7ff24b5fdb128c4e30b7a2b9bfd9701854c2d6",
     "enhanced_repository": "enhansome/enhansome-public-apis",
     "enhanced_repository_description": null,
     "title": "Awesome public apis with stars"

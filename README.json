@@ -21,7 +21,7 @@
                 "open_issues": 477,
                 "owner": "justadudewhohacks",
                 "repo": "face-api.js",
-                "stars": 17995,
+                "stars": 17996,
                 "topics": [
                   "age-estimation",
                   "emotion-recognition",
@@ -40,7 +40,7 @@
               "first_seen": "2026-08-28T04:22:23.931Z"
             }
           ],
-          "description": "⬆ Back to Index",
+          "description": "⬆ Back to Index | _done | Actions for AI. Real-world tasks your agent can't do alone. | No | Unknown |",
           "node_type": "group",
           "title": "AI"
         },
@@ -118,7 +118,7 @@
                 "open_issues": 67,
                 "owner": "AniList",
                 "repo": "docs",
-                "stars": 1353,
+                "stars": 1352,
                 "topics": [
                   "anichart",
                   "anilist",
@@ -154,7 +154,7 @@
                 "open_issues": 0,
                 "owner": "cheatsnake",
                 "repo": "emojihub",
-                "stars": 221,
+                "stars": 222,
                 "topics": [
                   "api",
                   "emoji",
@@ -181,7 +181,7 @@
                 "id": 28979124,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-30T14:25:18Z",
+                "last_commit": "2026-12-02T02:22:38Z",
                 "open_issues": 20,
                 "owner": "harvardartmuseums",
                 "repo": "api-docs",
@@ -357,7 +357,7 @@
                 "open_issues": 33,
                 "owner": "fawazahmed0",
                 "repo": "quran-api",
-                "stars": 1226,
+                "stars": 1227,
                 "topics": [
                   "al-quran",
                   "api",
@@ -482,11 +482,11 @@
                 "id": 316913418,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-30T02:22:31Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T00:44:31Z",
+                "open_issues": 3,
                 "owner": "binance",
                 "repo": "binance-spot-api-docs",
-                "stars": 4920,
+                "stars": 4921,
                 "topics": [
                   "binance-api",
                   "documentation",
@@ -544,7 +544,7 @@
                 "open_issues": 17,
                 "owner": "btcid",
                 "repo": "indodax-official-api-docs",
-                "stars": 175,
+                "stars": 176,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:22:23.931Z"
@@ -572,7 +572,7 @@
                 "open_issues": 0,
                 "owner": "fawazahmed0",
                 "repo": "currency-api",
-                "stars": 93,
+                "stars": 94,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:22:23.931Z"
@@ -1258,7 +1258,7 @@
                 "id": 218856223,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T04:20:19Z",
+                "last_commit": "2026-12-02T08:38:16Z",
                 "open_issues": 20,
                 "owner": "favware",
                 "repo": "graphql-pokemon",
@@ -1548,11 +1548,11 @@
                 "id": 39113829,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:10:14Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-02T04:56:59Z",
+                "open_issues": 4,
                 "owner": "IcaliaLabs",
                 "repo": "sepomex",
-                "stars": 110,
+                "stars": 109,
                 "topics": [
                   "api",
                   "grape",
@@ -2007,8 +2007,8 @@
                 "id": 25596429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:00:06Z",
-                "open_issues": 44,
+                "last_commit": "2026-12-02T15:28:44Z",
+                "open_issues": 42,
                 "owner": "Hipo",
                 "repo": "university-domains-list",
                 "stars": 1685,
@@ -2039,7 +2039,7 @@
                 "open_issues": 296,
                 "owner": "anuraghazra",
                 "repo": "github-readme-stats",
-                "stars": 79848,
+                "stars": 79849,
                 "topics": [
                   "dynamic",
                   "profile-readme",
@@ -2164,7 +2164,7 @@
                 "open_issues": 27,
                 "owner": "DenverCoder1",
                 "repo": "readme-typing-svg",
-                "stars": 9560,
+                "stars": 9564,
                 "topics": [
                   "animation",
                   "dynamic",
@@ -2244,7 +2244,7 @@
                 "open_issues": 77,
                 "owner": "r-spacex",
                 "repo": "SpaceX-API",
-                "stars": 10917,
+                "stars": 10918,
                 "topics": [
                   "api",
                   "capsule",
@@ -2344,11 +2344,11 @@
                 "id": 346424381,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T12:43:57Z",
+                "last_commit": "2026-12-01T19:00:06Z",
                 "open_issues": 20,
                 "owner": "fingerprintjs",
                 "repo": "BotD",
-                "stars": 1507,
+                "stars": 1508,
                 "topics": [
                   "automation",
                   "bot-detection",
@@ -2565,11 +2565,11 @@
                 "id": 346433598,
                 "language": "Elixir",
                 "license": "MIT",
-                "last_commit": "2026-11-11T10:31:34Z",
-                "open_issues": 13,
+                "last_commit": "2026-12-01T12:12:38Z",
+                "open_issues": 12,
                 "owner": "Phineas",
                 "repo": "lanyard",
-                "stars": 1510,
+                "stars": 1511,
                 "topics": [
                   "discord",
                   "discord-rpc",
@@ -2857,7 +2857,7 @@
                 "open_issues": 6,
                 "owner": "TelegramPlayground",
                 "repo": "Free-Movie-Series-DB-API",
-                "stars": 183,
+                "stars": 184,
                 "topics": [
                   "api",
                   "bot",
@@ -3076,7 +3076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:22:54.282Z",
+    "last_updated": "2026-12-02T16:05:29.951Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative list of public APIs for developers",
@@ -3084,11 +3084,11 @@
       "id": 490985210,
       "language": "JavaScript",
       "license": "MIT",
-      "last_commit": "2026-12-01T07:08:02Z",
-      "open_issues": 54,
+      "last_commit": "2026-12-02T15:09:02Z",
+      "open_issues": 60,
       "owner": "marcelscruz",
       "repo": "public-apis",
-      "stars": 9800,
+      "stars": 9802,
       "topics": [
         "apis",
         "awesome",
@@ -3101,7 +3101,7 @@
         "resources"
       ]
     },
-    "original_repository_sha": "e308eb601ec4ee878891936a0eef52f955cb0917",
+    "original_repository_sha": "b22b7690945c9b07c0515decfdd6cece87b9a6e0",
     "enhanced_repository": "enhansome/enhansome-public-apis",
     "enhanced_repository_description": null,
     "title": "Awesome public apis with stars"
